@@ -87,9 +87,11 @@ header {
 }
 .navlinks {
   display:flex;
-  gap:34px;
+  gap:56px;
   color:#ddd;
-  font-size:12px;
+  font-size:15px;
+  font-weight:500;
+  letter-spacing:.04em;
 }
 .navlinks a:hover {
   color:var(--accent);
