@@ -1,5 +1,5 @@
 // Configure com o número do João no formato internacional, apenas dígitos. Ex.: 5511999999999
-const WHATSAPP_NUMBER = "553199055545";
+const WHATSAPP_NUMBER = "5531999055545";
 document.getElementById('year').textContent = new Date().getFullYear();
 document.getElementById('booking-form').addEventListener('submit', event => {
   event.preventDefault();
