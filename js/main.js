@@ -5,7 +5,7 @@ document.getElementById('booking-form').addEventListener('submit', event => {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
   const message = [
-    'Olá, João! Gostaria de agendar uma avaliação.',
+    'Olá, João! Gostaria de agendar uma Consultoria.',
     '',
     `Nome: ${form.get('name')}`,
     `Meu WhatsApp: ${form.get('phone')}`,
