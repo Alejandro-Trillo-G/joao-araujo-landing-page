@@ -9,7 +9,7 @@ document.getElementById('booking-form').addEventListener('submit', event => {
     '',
     `Nome: ${form.get('name')}`,
     `Meu WhatsApp: ${form.get('phone')}`,
-    `Data preferida: ${form.get('date')}`,
+    `Data preferida: ${String(form.get('date')).split('-').reverse().join('/')}`,
     `Período: ${form.get('time')}`,
     form.get('goal') ? `Objetivo: ${form.get('goal')}` : ''
   ].filter(Boolean).join('\n');
